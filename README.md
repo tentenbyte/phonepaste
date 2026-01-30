@@ -24,7 +24,7 @@ If you use **KDE Connect** on your phone and click **Send to cursor** (which typ
 you can run `kdeconnect-enter` to automatically press **Enter** after the injected typing finishes.
 
 ```bash
-./target/release/kdeconnect-enter --delay-ms 500
+./target/release/kdeconnect-enter --delay-ms 200
 ```
 
 ### Run as a user service (systemd)

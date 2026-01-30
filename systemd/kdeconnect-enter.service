@@ -4,7 +4,7 @@ After=default.target
 
 [Service]
 Type=simple
-ExecStart=%h/.local/bin/kdeconnect-enter --delay-ms 500
+ExecStart=%h/.local/bin/kdeconnect-enter --delay-ms 200
 Restart=on-failure
 RestartSec=0.5
 
